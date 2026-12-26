@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-25T19:34:31.419156+00:00",
+    "fetched_at": "2026-12-26T18:38:35.207939+00:00",
     "area": "Salem, OR",
     "max_days_old": 14,
     "sources_used": [
@@ -23,7 +23,7 @@
   },
   "jobs": [
     {
-      "id": "live-cloud-cybersecurity-information-system-security-officer-isso-junior-5917-smx-7655faf10b47",
+      "id": "live-cloud-cybersecurity-information-system-security-officer-isso-junior-5917-smx-urce94e812e8",
       "title": "Cloud Cybersecurity Information System Security Officer (ISSO) - Junior (5917)",
       "employer": "SMX",
       "categories": [
@@ -44,7 +44,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6009741026?se=eojoMJoA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=F341D0C2BCFCAFA4298AFD7B077F7655FAF10B47",
+      "apply_url": "https://www.adzuna.com/details/6009741026?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-18",
       "source": "adzuna",
       "source_query": "security officer",
@@ -116,6 +116,37 @@
       "licenses_required": []
     },
     {
+      "id": "live-center-based-registered-behavior-technician-rbt-centria-autism-urce94e812e8",
+      "title": "Center-Based Registered Behavior Technician (RBT)",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 47647.27,
+      "pay_max": 47647.27,
+      "pay_type": "annual",
+      "pay_display": "$47,647\u2013$47,647",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.947627,
+      "lng": -123.001188,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020634681?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
       "id": "live-center-based-child-autism-specialist-centria-autism-urce94e812e8",
       "title": "Center-Based Child Autism Specialist",
       "employer": "Centria Autism",
@@ -172,6 +203,161 @@
       "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-registered-behavior-technician-centria-autism-urce94e812e8",
+      "title": "Registered Behavior Technician",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021696043?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-behavior-technician-centria-autism-urce94e812e8",
+      "title": "Behavior Technician",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021643523?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-child-autism-specialist-we-train-you-centria-autism-urce94e812e8",
+      "title": "Child Autism Specialist - We Train You",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021619439?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-behavior-interventionist-centria-autism-urce94e812e8",
+      "title": "Behavior Interventionist",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021514407?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-behavior-technician-work-with-kids-training-provided-centria-autism-urce94e812e8",
+      "title": "Behavior Technician - Work with Kids - Training Provided",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021512339?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "retail",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -240,6 +426,68 @@
       "licenses_required": []
     },
     {
+      "id": "live-child-autism-specialist-we-train-you-centria-autism-urce94e812e8",
+      "title": "Child Autism Specialist - We Train You",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Marion County, Stayton",
+      "lat": 44.800678,
+      "lng": -122.794533,
+      "south_salem": true,
+      "apply_url": "https://www.adzuna.com/details/6020851574?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-registered-behavior-technician-rbt-centria-autism-urce94e812e8",
+      "title": "Registered Behavior Technician (RBT)",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Yamhill County, Mcminnville",
+      "lat": 45.210116,
+      "lng": -123.198716,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020850303?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
       "id": "live-behavior-technician-centria-autism-urce94e812e8",
       "title": "Behavior Technician",
       "employer": "Centria Autism",
@@ -272,6 +520,68 @@
     },
     {
       "id": "live-behavior-technician-work-with-kids-training-provided-centria-autism-urce94e812e8",
+      "title": "Behavior Technician- Work with Kids - Training Provided",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Marion County, Stayton",
+      "lat": 44.800678,
+      "lng": -122.794533,
+      "south_salem": true,
+      "apply_url": "https://www.adzuna.com/details/6020726494?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-behavior-technician-work-with-kids-training-provided-centria-autism-urce94e812e8",
+      "title": "Behavior Technician - Work with Kids - Training Provided",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Yamhill County, Mcminnville",
+      "lat": 45.210116,
+      "lng": -123.198716,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020710888?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-behavior-technician-work-with-kids-training-provided-centria-autism-urce94e812e8",
       "title": "Behavior Technician - Work with Kids - Training Provided",
       "employer": "Centria Autism",
       "categories": [
@@ -293,6 +603,68 @@
       "lng": -122.783146,
       "south_salem": false,
       "apply_url": "https://www.adzuna.com/details/6020710311?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-registered-behavior-technician-rbt-centria-autism-urce94e812e8",
+      "title": "Registered Behavior Technician (RBT)",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Clackamas County, Molalla",
+      "lat": 45.147345,
+      "lng": -122.577032,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020685397?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-behavior-technician-centria-autism-urce94e812e8",
+      "title": "Behavior Technician",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Marion County, Stayton",
+      "lat": 44.800678,
+      "lng": -122.794533,
+      "south_salem": true,
+      "apply_url": "https://www.adzuna.com/details/6020668074?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -364,6 +736,68 @@
       "licenses_required": []
     },
     {
+      "id": "live-behavior-technician-work-with-kids-training-provided-centria-autism-urce94e812e8",
+      "title": "Behavior Technician - Work with Kids - Training Provided",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Clackamas County, Molalla",
+      "lat": 45.147345,
+      "lng": -122.577032,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020625069?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-spanish-speaking-behavior-technician-centria-autism-urce94e812e8",
+      "title": "Spanish Speaking Behavior Technician",
+      "employer": "Centria Autism",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 39520.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$39,520\u2013$49,920",
+      "match_score": 80,
+      "match_tier": "high",
+      "address": "US, Oregon, Marion County, Woodburn",
+      "lat": 45.143731,
+      "lng": -122.855373,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020531076?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
       "id": "live-registered-behavior-technician-rbt-centria-autism-urce94e812e8",
       "title": "Registered Behavior Technician (RBT)",
       "employer": "Centria Autism",
@@ -395,8 +829,8 @@
       "licenses_required": []
     },
     {
-      "id": "live-behavior-technician-centria-autism-urce94e812e8",
-      "title": "Behavior Technician",
+      "id": "live-registered-behavior-technician-rbt-centria-autism-urce94e812e8",
+      "title": "Registered Behavior Technician (RBT)",
       "employer": "Centria Autism",
       "categories": [
         "retail"
@@ -412,73 +846,11 @@
       "pay_display": "$39,520\u2013$49,920",
       "match_score": 80,
       "match_tier": "high",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.210116,
-      "lng": -123.198716,
+      "address": "US, Oregon, Polk County, Dallas",
+      "lat": 44.919284,
+      "lng": -123.317047,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6020441080?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-behavior-technician-work-with-kids-training-provided-centria-autism-urce94e812e8",
-      "title": "Behavior Technician - Work with Kids - Training Provided",
-      "employer": "Centria Autism",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 39520.0,
-      "pay_max": 49920.0,
-      "pay_type": "annual",
-      "pay_display": "$39,520\u2013$49,920",
-      "match_score": 80,
-      "match_tier": "high",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.002807,
-      "lng": -123.020964,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6020435917?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-child-autism-specialist-we-train-you-centria-autism-urce94e812e8",
-      "title": "Child Autism Specialist - We Train You",
-      "employer": "Centria Autism",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 39520.0,
-      "pay_max": 49920.0,
-      "pay_type": "annual",
-      "pay_display": "$39,520\u2013$49,920",
-      "match_score": 80,
-      "match_tier": "high",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.210116,
-      "lng": -123.198716,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6020435716?utm_medium=api&utm_source=94e812e8",
+      "apply_url": "https://www.adzuna.com/details/6020448130?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -643,38 +1015,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-deliver-with-uber-eats-no-experience-required-uber-eats-7ea6e7cef7a0",
-      "title": "Deliver with Uber Eats, No Experience Required",
-      "employer": "Uber eats",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 30098.97,
-      "pay_max": 30098.97,
-      "pay_type": "annual",
-      "pay_display": "$30,099\u2013$30,099",
-      "match_score": 80,
-      "match_tier": "high",
-      "address": "US, Oregon, Polk County, Dallas",
-      "lat": 44.923977,
-      "lng": -123.328263,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6021056659?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=11303FFBDA026D03D3FBE6C0EEAE7EA6E7CEF7A0",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-enterprise-security-resiliency-consultant-engagement-manager-kyndryl-d58272483ad3",
+      "id": "live-enterprise-security-resiliency-consultant-engagement-manager-kyndryl-urce94e812e8",
       "title": "Enterprise Security Resiliency Consultant - Engagement Manager",
       "employer": "Kyndryl",
       "categories": [
@@ -695,7 +1036,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019918854?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=7C4709F3DCAE11002527B28B6552D58272483AD3",
+      "apply_url": "https://www.adzuna.com/details/6019918854?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -705,7 +1046,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-firmware-manager-cra-compliance-marine-copeland-89d99435bed7",
+      "id": "live-firmware-manager-cra-compliance-marine-copeland-urce94e812e8",
       "title": "Firmware Manager - CRA Compliance, Marine",
       "employer": "Copeland",
       "categories": [
@@ -726,7 +1067,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020810166?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=CAE27E2DA4895148592788AAE17689D99435BED7",
+      "apply_url": "https://www.adzuna.com/details/6020810166?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -736,7 +1077,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-senior-workday-financials-engineer-eliassen-group-ff3b07eb3071",
+      "id": "live-senior-workday-financials-engineer-eliassen-group-urce94e812e8",
       "title": "Senior Workday Financials Engineer",
       "employer": "Eliassen Group",
       "categories": [
@@ -757,7 +1098,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018358308?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=2B45E1B8522109417C4D5E8FC953FF3B07EB3071",
+      "apply_url": "https://www.adzuna.com/details/6018358308?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -767,7 +1108,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-remediation-principal-project-manager-1-chemours-b6341b3e7fbc",
+      "id": "live-remediation-principal-project-manager-1-chemours-urce94e812e8",
       "title": "Remediation Principal Project Manager 1",
       "employer": "Chemours",
       "categories": [
@@ -788,7 +1129,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018354926?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=25861BC420FDA827EA4C8C768B34B6341B3E7FBC",
+      "apply_url": "https://www.adzuna.com/details/6018354926?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "custodian",
@@ -798,7 +1139,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-senior-threat-intelligence-platform-engineer-coinbase-cc3155557f0f",
+      "id": "live-senior-threat-intelligence-platform-engineer-coinbase-urce94e812e8",
       "title": "Senior Threat Intelligence Platform Engineer",
       "employer": "Coinbase",
       "categories": [
@@ -819,7 +1160,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020809798?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=B933AA62719C1DACC7619625F395CC3155557F0F",
+      "apply_url": "https://www.adzuna.com/details/6020809798?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -829,7 +1170,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-senior-manager-cloud-security-cognizant-f86d705f3f35",
+      "id": "live-senior-manager-cloud-security-cognizant-urce94e812e8",
       "title": "Senior Manager, Cloud Security",
       "employer": "Cognizant",
       "categories": [
@@ -850,7 +1191,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6002569886?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=5105A0D219FF612B140F43131257F86D705F3F35",
+      "apply_url": "https://www.adzuna.com/details/6002569886?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-13",
       "source": "adzuna",
       "source_query": "custodian",
@@ -860,7 +1201,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-senior-software-development-engineer-cvs-health-28907aa6c40e",
+      "id": "live-senior-software-development-engineer-cvs-health-urce94e812e8",
       "title": "Senior Software Development Engineer",
       "employer": "CVS Health",
       "categories": [
@@ -881,7 +1222,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020811256?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=03671CDA9740973C443DEADF8B2D28907AA6C40E",
+      "apply_url": "https://www.adzuna.com/details/6020811256?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -891,7 +1232,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-sr-finance-manager-copeland-a2ef230ff8cf",
+      "id": "live-sr-finance-manager-copeland-urce94e812e8",
       "title": "Sr. Finance Manager",
       "employer": "Copeland",
       "categories": [
@@ -912,7 +1253,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020810165?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=4AD25FC452BFEC78FE9450E2D08DA2EF230FF8CF",
+      "apply_url": "https://www.adzuna.com/details/6020810165?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -922,7 +1263,38 @@
       "licenses_required": []
     },
     {
-      "id": "live-staff-blockchain-security-engineer-coinbase-bc05ce2ab3f9",
+      "id": "live-travel-radiology-tech-diagnostic-radiologic-tech-good-samaritan-regional-medical-urce94e812e8",
+      "title": "Travel - Radiology Tech - Diagnostic Radiologic Tech",
+      "employer": "Good Samaritan Regional Medical Center",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 134108.0,
+      "pay_max": 134108.0,
+      "pay_type": "annual",
+      "pay_display": "$134,108\u2013$134,108",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Benton County, Corvallis",
+      "lat": 44.6421,
+      "lng": -123.2754,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6020636214?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-staff-blockchain-security-engineer-coinbase-urce94e812e8",
       "title": "Staff Blockchain Security Engineer",
       "employer": "Coinbase",
       "categories": [
@@ -943,7 +1315,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6002570012?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=B8D2AA5A47798751188C3C2D7DA6BC05CE2AB3F9",
+      "apply_url": "https://www.adzuna.com/details/6002570012?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-13",
       "source": "adzuna",
       "source_query": "custodian",
@@ -953,7 +1325,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-aws-data-engineer-cognizant-de9980ab0202",
+      "id": "live-aws-data-engineer-cognizant-urce94e812e8",
       "title": "AWS Data Engineer",
       "employer": "Cognizant",
       "categories": [
@@ -974,7 +1346,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018355830?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=5CE69BCD59D6383BCCFBF87DEDFDDE9980AB0202",
+      "apply_url": "https://www.adzuna.com/details/6018355830?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -984,7 +1356,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-principal-cloud-network-architect-oracle-2329bbefa0cc",
+      "id": "live-principal-cloud-network-architect-oracle-urce94e812e8",
       "title": "Principal Cloud Network Architect",
       "employer": "Oracle",
       "categories": [
@@ -1005,7 +1377,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020826044?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=B9D608E9F46530CAB041BF4830222329BBEFA0CC",
+      "apply_url": "https://www.adzuna.com/details/6020826044?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1015,38 +1387,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-travel-sonographer-ultrasound-tech-echocardiography-good-samaritan-regional-medi-urce94e812e8",
-      "title": "Travel - Sonographer / Ultrasound Tech - Echocardiography",
-      "employer": "Good Samaritan Regional Medical Center",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 123708.0,
-      "pay_max": 123708.0,
-      "pay_type": "annual",
-      "pay_display": "$123,708\u2013$123,708",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Benton County, Corvallis",
-      "lat": 44.6421,
-      "lng": -123.2754,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019703410?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-enterprise-security-resiliency-analyst-kyndryl-7964730b3b47",
+      "id": "live-enterprise-security-resiliency-analyst-kyndryl-urce94e812e8",
       "title": "Enterprise Security Resiliency Analyst",
       "employer": "Kyndryl",
       "categories": [
@@ -1067,7 +1408,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019918832?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=4D5B1F018E5675DC9F096D3BFC1C7964730B3B47",
+      "apply_url": "https://www.adzuna.com/details/6019918832?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1077,40 +1418,9 @@
       "licenses_required": []
     },
     {
-      "id": "live-sap-ewm-senior-consulting-location-open-ey-52aaa43fd40d",
-      "title": "SAP - EWM - Senior - Consulting - Location OPEN",
-      "employer": "EY",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 117201.95,
-      "pay_max": 117201.95,
-      "pay_type": "annual",
-      "pay_display": "$117,202\u2013$117,202",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.94379,
-      "lng": -123.02826,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019925727?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=88B00D5F0317E4A269562A4E9AFA52AAA43FD40D",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-sap-ewm-senior-consulting-location-open-ey-52aaa43fd40d",
-      "title": "SAP - EWM - Senior - Consulting - Location OPEN",
-      "employer": "EY",
+      "id": "live-senior-sales-consultant-oracle-urce94e812e8",
+      "title": "Senior Sales Consultant",
+      "employer": "Oracle",
       "categories": [
         "retail"
       ],
@@ -1119,81 +1429,50 @@
         "adzuna",
         "retail"
       ],
-      "pay_min": 117201.95,
-      "pay_max": 117201.95,
+      "pay_min": 121037.02,
+      "pay_max": 121037.02,
       "pay_type": "annual",
-      "pay_display": "$117,202\u2013$117,202",
+      "pay_display": "$121,037\u2013$121,037",
       "match_score": 65,
       "match_tier": "medium",
       "address": "US, Oregon, Marion County, Salem",
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019925727?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=88B00D5F0317E4A269562A4E9AFA52AAA43FD40D",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-regional-partner-sales-manager-goto-bd503b498135",
-      "title": "Regional Partner Sales Manager",
-      "employer": "GoTo",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 116514.78,
-      "pay_max": 116514.78,
-      "pay_type": "annual",
-      "pay_display": "$116,515\u2013$116,515",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.94379,
-      "lng": -123.02826,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019910103?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=6E92BFF932DEDDB8231BD34DF91EBD503B498135",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-principal-consultant-data-and-analytics-concentrix-6c6f337b492a",
-      "title": "Principal Consultant, Data and Analytics",
-      "employer": "Concentrix",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 116263.7,
-      "pay_max": 116263.7,
-      "pay_type": "annual",
-      "pay_display": "$116,264\u2013$116,264",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.94379,
-      "lng": -123.02826,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020810094?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=A405DE25BD599574954DA896FB736C6F337B492A",
+      "apply_url": "https://www.adzuna.com/details/6020826709?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-sap-ewm-senior-consulting-location-open-ey-urce94e812e8",
+      "title": "SAP - EWM - Senior - Consulting - Location OPEN",
+      "employer": "EY",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 117201.95,
+      "pay_max": 117201.95,
+      "pay_type": "annual",
+      "pay_display": "$117,202\u2013$117,202",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6019925727?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-24",
+      "source": "adzuna",
       "source_query": "warehouse",
       "status": "open",
       "priority_call": false,
@@ -1201,7 +1480,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-senior-data-and-reporting-professional-humana-2757bdafa51e",
+      "id": "live-senior-data-and-reporting-professional-humana-urce94e812e8",
       "title": "Senior Data and Reporting Professional",
       "employer": "Humana",
       "categories": [
@@ -1222,7 +1501,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019917682?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=94356289C88BC537558A4A7AF2722757BDAFA51E",
+      "apply_url": "https://www.adzuna.com/details/6019917682?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1232,38 +1511,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-sales-manager-panorama-mortgage-group-urce94e812e8",
-      "title": "Sales Manager",
-      "employer": "Panorama Mortgage Group",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 109671.69,
-      "pay_max": 109671.69,
-      "pay_type": "annual",
-      "pay_display": "$109,672\u2013$109,672",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.947627,
-      "lng": -123.001188,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019425237?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-sr-consultant-operational-excellence-network-operations-cardinal-health-1330492d2c9a",
+      "id": "live-sr-consultant-operational-excellence-network-operations-cardinal-health-urce94e812e8",
       "title": "Sr Consultant - Operational Excellence - Network Operations",
       "employer": "Cardinal Health",
       "categories": [
@@ -1284,7 +1532,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019922525?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=B6F9A31DBCD42B6711D37BFEADE31330492D2C9A",
+      "apply_url": "https://www.adzuna.com/details/6019922525?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1356,7 +1604,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-sr-field-service-supervisor-honeywell-technologies-a41a718d0f7f",
+      "id": "live-sr-field-service-supervisor-honeywell-technologies-urce94e812e8",
       "title": "Sr Field Service Supervisor",
       "employer": "Honeywell Technologies",
       "categories": [
@@ -1377,7 +1625,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020819855?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=E6FB0CE6796CC7BF8171A0510599A41A718D0F7F",
+      "apply_url": "https://www.adzuna.com/details/6020819855?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1387,40 +1635,71 @@
       "licenses_required": []
     },
     {
-      "id": "live-class-a-cdl-company-driver-1yr-exp-required-regional-reefer-90k-100k-per-year-pe-eec254651435",
-      "title": "Class A CDL Company Driver - 1yr EXP Required - Regional - Reefer - $90k - $100k per year - Performance Food Service",
-      "employer": "Performance Food Service",
+      "id": "live-senior-user-experience-designer-nashville-oracle-urce94e812e8",
+      "title": "Senior User Experience Designer-Nashville",
+      "employer": "Oracle",
       "categories": [
-        "driver"
+        "retail"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "driver"
+        "retail"
       ],
-      "pay_min": 90000.0,
-      "pay_max": 100000.0,
+      "pay_min": 97042.79,
+      "pay_max": 97042.79,
       "pay_type": "annual",
-      "pay_display": "$90,000\u2013$100,000",
+      "pay_display": "$97,043\u2013$97,043",
       "match_score": 65,
       "match_tier": "medium",
       "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.947627,
-      "lng": -123.001188,
+      "lat": 44.94379,
+      "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6021090387?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=7422B714EBE9D3A6C9C0B3BE7DE4EEC254651435",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021874170?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
-      "source_query": "delivery driver",
+      "source_query": "retail",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-regional-truck-driver-company-1yr-exp-required-reefer-90k-100k-per-year-performa-49ee48a41017",
-      "title": "Regional Truck Driver Company - 1yr EXP Required - Reefer - $90k - $100k per year - Performance Food Service",
-      "employer": "Performance Food Service",
+      "id": "live-senior-user-experience-designer-nashville-oracle-urce94e812e8",
+      "title": "Senior User Experience Designer-Nashville",
+      "employer": "Oracle",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 96673.3,
+      "pay_max": 96673.3,
+      "pay_type": "annual",
+      "pay_display": "$96,673\u2013$96,673",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021873722?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-market-fulfillment-lead-walmart-urce94e812e8",
+      "title": "Market Fulfillment Lead",
+      "employer": "Walmart",
       "categories": [
         "driver"
       ],
@@ -1429,18 +1708,18 @@
         "adzuna",
         "driver"
       ],
-      "pay_min": 90000.0,
-      "pay_max": 100000.0,
+      "pay_min": 90442.35,
+      "pay_max": 90442.35,
       "pay_type": "annual",
-      "pay_display": "$90,000\u2013$100,000",
+      "pay_display": "$90,442\u2013$90,442",
       "match_score": 65,
       "match_tier": "medium",
       "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.947627,
-      "lng": -123.001188,
+      "lat": 44.94379,
+      "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6021090377?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=9ED977B85BED46214CFA884AE4AD49EE48A41017",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6009743287?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-18",
       "source": "adzuna",
       "source_query": "delivery driver",
       "status": "open",
@@ -1470,7 +1749,7 @@
       "lat": 44.947627,
       "lng": -123.001188,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020600369?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=0B6265419B0FCE897C2AA15C5666A112471D8138",
+      "apply_url": "https://www.adzuna.com/land/ad/6020600369?se=KFP2jVsB8hGHI91A7Qtd0g&utm_medium=api&utm_source=94e812e8&v=0B6265419B0FCE897C2AA15C5666A112471D8138",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "delivery driver",
@@ -1501,7 +1780,7 @@
       "lat": 44.947627,
       "lng": -123.001188,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020596240?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=C6E3428A8BE289B5D7615BA0405D6F974894E9CB",
+      "apply_url": "https://www.adzuna.com/land/ad/6020596240?se=KFP2jVsB8hGHI91A7Qtd0g&utm_medium=api&utm_source=94e812e8&v=C6E3428A8BE289B5D7615BA0405D6F974894E9CB",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "delivery driver",
@@ -1532,7 +1811,7 @@
       "lat": 44.947627,
       "lng": -123.001188,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020596069?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=6BDE67681C9EC8EEFE5B363137E9287783E4E9DD",
+      "apply_url": "https://www.adzuna.com/land/ad/6020596069?se=KFP2jVsB8hGHI91A7Qtd0g&utm_medium=api&utm_source=94e812e8&v=6BDE67681C9EC8EEFE5B363137E9287783E4E9DD",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "delivery driver",
@@ -1542,7 +1821,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-hydro-lean-leader-ge-vernova-ed6194fbf335",
+      "id": "live-hydro-lean-leader-ge-vernova-urce94e812e8",
       "title": "Hydro Lean Leader",
       "employer": "GE Vernova",
       "categories": [
@@ -1563,7 +1842,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018358591?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=8E406A22891B58C9D9BA9D72A903ED6194FBF335",
+      "apply_url": "https://www.adzuna.com/details/6018358591?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "custodian",
@@ -1573,7 +1852,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-substation-engineer-actalent-cff43a774221",
+      "id": "live-substation-engineer-actalent-urce94e812e8",
       "title": "Substation Engineer",
       "employer": "Actalent",
       "categories": [
@@ -1594,7 +1873,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6002565759?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=E926AC3503681D23CA6BF4DFC15FCFF43A774221",
+      "apply_url": "https://www.adzuna.com/details/6002565759?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-13",
       "source": "adzuna",
       "source_query": "custodian",
@@ -1666,38 +1945,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-senior-account-manager-visualization-and-data-solutions-thermo-fisher-scientific-urce94e812e8",
-      "title": "Senior Account Manager - Visualization and Data Solutions",
-      "employer": "Thermo Fisher Scientific",
-      "categories": [
-        "general"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "general"
-      ],
-      "pay_min": 81762.11,
-      "pay_max": 81762.11,
-      "pay_type": "annual",
-      "pay_display": "$81,762\u2013$81,762",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.946482,
-      "lng": -123.001894,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6015754566?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-21",
-      "source": "adzuna",
-      "source_query": "custodian",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-area-manager-amazon-75234055efd3",
+      "id": "live-area-manager-amazon-urce94e812e8",
       "title": "Area Manager",
       "employer": "Amazon",
       "categories": [
@@ -1718,41 +1966,10 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020805751?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=27F585A9AF60093901FD4FED6E9B75234055EFD3",
+      "apply_url": "https://www.adzuna.com/details/6020805751?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-restaurant-general-manager-es-o-en-management-llc-b48eec0a5d6f",
-      "title": "Restaurant General Manager",
-      "employer": "ES-O-EN Management LLC",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 77832.38,
-      "pay_max": 77832.38,
-      "pay_type": "annual",
-      "pay_display": "$77,832\u2013$77,832",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.946482,
-      "lng": -123.001894,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020408133?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=97CCB4A79D17F25F677E217B8684B48EEC0A5D6F",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -1790,7 +2007,69 @@
       "licenses_required": []
     },
     {
-      "id": "live-manager-financial-planning-and-analysis-cardinal-health-a84147bc6c6d",
+      "id": "live-hvac-maintenance-technician-diego-garcia-serco-urce94e812e8",
+      "title": "HVAC Maintenance Technician - Diego Garcia",
+      "employer": "Serco",
+      "categories": [
+        "general"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "general"
+      ],
+      "pay_min": 74798.37,
+      "pay_max": 74798.37,
+      "pay_type": "annual",
+      "pay_display": "$74,798\u2013$74,798",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021881019?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "custodian",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-senior-analyst-hr-analytics-remote-us-maximus-urce94e812e8",
+      "title": "Senior Analyst, HR Analytics (Remote, US)",
+      "employer": "Maximus",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 74639.25,
+      "pay_max": 74639.25,
+      "pay_type": "annual",
+      "pay_display": "$74,639\u2013$74,639",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021872562?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-manager-financial-planning-and-analysis-cardinal-health-urce94e812e8",
       "title": "Manager, Financial Planning and Analysis",
       "employer": "Cardinal Health",
       "categories": [
@@ -1811,7 +2090,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018375890?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=08391345E3CF307C630EB1EC052DA84147BC6C6D",
+      "apply_url": "https://www.adzuna.com/details/6018375890?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1842,7 +2121,7 @@
       "lat": 44.946482,
       "lng": -123.001894,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019417425?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=9C30375AF992ADAF592D07607E0CBDD0245D9E63",
+      "apply_url": "https://www.adzuna.com/land/ad/6019417425?se=pncijVsB8hGS8dYU2KLbkA&utm_medium=api&utm_source=94e812e8&v=9C30375AF992ADAF592D07607E0CBDD0245D9E63",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -1852,9 +2131,9 @@
       "licenses_required": []
     },
     {
-      "id": "live-store-manager-corvallis-corvallis-urce94e812e8",
-      "title": "Store Manager Corvallis",
-      "employer": "Corvallis",
+      "id": "live-life-insurance-sales-agent-mw-agency-urce94e812e8",
+      "title": "Life Insurance Sales Agent",
+      "employer": "MW Agency",
       "categories": [
         "retail"
       ],
@@ -1863,18 +2142,18 @@
         "adzuna",
         "retail"
       ],
-      "pay_min": 68744.0,
-      "pay_max": 83200.0,
+      "pay_min": 64609.61,
+      "pay_max": 64609.61,
       "pay_type": "annual",
-      "pay_display": "$68,744\u2013$83,200",
+      "pay_display": "$64,610\u2013$64,610",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Benton County, Corvallis",
-      "lat": 44.6421,
-      "lng": -123.2754,
+      "address": "US, Oregon, Polk County, Dallas",
+      "lat": 44.919284,
+      "lng": -123.317047,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019749470?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
+      "apply_url": "https://www.adzuna.com/details/6021112126?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
       "status": "open",
@@ -1883,40 +2162,40 @@
       "licenses_required": []
     },
     {
-      "id": "live-ae-brand-ambassador-sales-associate-american-eagle-outfitters-urce94e812e8",
-      "title": "AE - Brand Ambassador (Sales Associate)",
-      "employer": "American Eagle Outfitters",
+      "id": "live-lead-driver-holistic-industries-urce94e812e8",
+      "title": "Lead Driver",
+      "employer": "Holistic Industries",
       "categories": [
-        "retail"
+        "driver"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "retail"
+        "driver"
       ],
-      "pay_min": 66998.97,
-      "pay_max": 66998.97,
+      "pay_min": 63940.37,
+      "pay_max": 63940.37,
       "pay_type": "annual",
-      "pay_display": "$66,999\u2013$66,999",
+      "pay_display": "$63,940\u2013$63,940",
       "match_score": 65,
       "match_tier": "medium",
       "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.947627,
-      "lng": -123.001188,
+      "lat": 44.946482,
+      "lng": -123.001894,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019827846?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
+      "apply_url": "https://www.adzuna.com/details/6020546557?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
       "source": "adzuna",
-      "source_query": "retail",
+      "source_query": "delivery driver",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-ae-brand-ambassador-sales-associate-american-eagle-outfitters-urce94e812e8",
-      "title": "AE - Brand Ambassador (Sales Associate)",
-      "employer": "American Eagle Outfitters",
+      "id": "live-pharmacy-technician-home-delivery-call-center-intermountain-health-urce94e812e8",
+      "title": "Pharmacy Technician Home Delivery Call Center",
+      "employer": "Intermountain Health",
       "categories": [
         "retail"
       ],
@@ -1925,18 +2204,18 @@
         "adzuna",
         "retail"
       ],
-      "pay_min": 62855.49,
-      "pay_max": 62855.49,
+      "pay_min": 63740.13,
+      "pay_max": 63740.13,
       "pay_type": "annual",
-      "pay_display": "$62,855\u2013$62,855",
+      "pay_display": "$63,740\u2013$63,740",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Woodburn",
-      "lat": 45.146589,
-      "lng": -122.856931,
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019965781?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
+      "apply_url": "https://www.adzuna.com/details/6020830680?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
       "status": "open",
@@ -1945,31 +2224,31 @@
       "licenses_required": []
     },
     {
-      "id": "live-maintenance-technician-ii-cabinetworks-group-urce94e812e8",
-      "title": "Maintenance Technician II",
-      "employer": "Cabinetworks Group",
+      "id": "live-class-a-cdl-driver-lrs-transportation-solutions-urce94e812e8",
+      "title": "Class A CDL Driver",
+      "employer": "LRS TRANSPORTATION SOLUTIONS",
       "categories": [
-        "warehouse"
+        "driver"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "warehouse"
+        "driver"
       ],
-      "pay_min": 62400.0,
-      "pay_max": 72800.0,
+      "pay_min": 62763.24,
+      "pay_max": 62763.24,
       "pay_type": "annual",
-      "pay_display": "$62,400\u2013$72,800",
+      "pay_display": "$62,763\u2013$62,763",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Polk County, Independence",
-      "lat": 44.851231,
-      "lng": -123.186766,
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.946482,
+      "lng": -123.001894,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/5999832203?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-11",
+      "apply_url": "https://www.adzuna.com/details/6010181617?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-18",
       "source": "adzuna",
-      "source_query": "forklift",
+      "source_query": "delivery driver",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -2007,7 +2286,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-onsite-medical-representative-amazon-ce6d2b117333",
+      "id": "live-onsite-medical-representative-amazon-urce94e812e8",
       "title": "Onsite Medical Representative",
       "employer": "Amazon",
       "categories": [
@@ -2028,7 +2307,7 @@
       "lat": 45.146589,
       "lng": -122.856931,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020805754?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=31D1CE94BBA65C991F76DA445ADBCE6D2B117333",
+      "apply_url": "https://www.adzuna.com/details/6020805754?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -2100,6 +2379,37 @@
       "licenses_required": []
     },
     {
+      "id": "live-it-security-engineer-iii-ai-app-tester-sedgwick-urce94e812e8",
+      "title": "IT Security Engineer III/AI App Tester",
+      "employer": "Sedgwick",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 58272.25,
+      "pay_max": 58272.25,
+      "pay_type": "annual",
+      "pay_display": "$58,272\u2013$58,272",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021880946?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
       "id": "live-facilities-technician-day-shift-albany-or-selmet-inc-urce94e812e8",
       "title": "Facilities Technician - Day Shift (Albany, OR)",
       "employer": "Selmet, Inc.",
@@ -2152,7 +2462,7 @@
       "lat": 45.143731,
       "lng": -122.855373,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020540549?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=4F57EE884B747DE60A6BAAFE7A2B6787F15CD947",
+      "apply_url": "https://www.adzuna.com/land/ad/6020540549?se=pncijVsB8hGS8dYU2KLbkA&utm_medium=api&utm_source=94e812e8&v=4F57EE884B747DE60A6BAAFE7A2B6787F15CD947",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -2187,37 +2497,6 @@
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-cdl-dry-van-driver-faith-in-transit-llc-9ece35c6288f",
-      "title": "CDL Dry Van Driver",
-      "employer": "Faith in Transit LLC",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 54080.0,
-      "pay_max": 66560.0,
-      "pay_type": "annual",
-      "pay_display": "$54,080\u2013$66,560",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.947627,
-      "lng": -123.001188,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018232318?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=EFC51C2418B59CDD1591D41C36489ECE35C6288F",
-      "posted": "2026-12-23",
-      "source": "adzuna",
-      "source_query": "delivery driver",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -2286,7 +2565,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-recycling-lead-hvy-eqp-operator-republic-services-3b3e64366f9e",
+      "id": "live-recycling-lead-hvy-eqp-operator-republic-services-urce94e812e8",
       "title": "Recycling Lead Hvy Eqp Operator",
       "employer": "Republic Services",
       "categories": [
@@ -2307,7 +2586,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019922408?se=OlTnMpoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=A8B13A5CA4D1FF157D2625AE6BC13B3E64366F9E",
+      "apply_url": "https://www.adzuna.com/details/6019922408?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "forklift",
@@ -2496,7 +2775,7 @@
       "apply_url": "https://www.adzuna.com/details/6016570226?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-21",
       "source": "adzuna",
-      "source_query": "warehouse",
+      "source_query": "forklift",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -2590,6 +2869,37 @@
       "posted": "2026-12-19",
       "source": "adzuna",
       "source_query": "forklift",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-facilities-maintenance-technician-optitrack-1f4121ef7ec8",
+      "title": "Facilities Maintenance Technician",
+      "employer": "OptiTrack",
+      "categories": [
+        "general"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "general"
+      ],
+      "pay_min": 48683.64,
+      "pay_max": 48683.64,
+      "pay_type": "annual",
+      "pay_display": "$48,684\u2013$48,684",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Benton County, Corvallis",
+      "lat": 44.642031,
+      "lng": -123.275878,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/land/ad/6021993015?se=BnExjlsB8hGHI91A7Qtd0g&utm_medium=api&utm_source=94e812e8&v=572DFF58403CF25CD0A5E36FDC961F4121EF7EC8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "custodian",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -2720,68 +3030,6 @@
       "licenses_required": []
     },
     {
-      "id": "live-forklift-operator-employers-overload-69a3fea5e581",
-      "title": "Forklift Operator",
-      "employer": "Employers Overload",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 46755.25,
-      "pay_max": 46755.25,
-      "pay_type": "annual",
-      "pay_display": "$46,755\u2013$46,755",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.633389,
-      "lng": -123.139563,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019378849?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=0C5B282214B6890AF4B1DA494EF769A3FEA5E581",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-forklift-operator-employers-overload-69a3fea5e581",
-      "title": "Forklift Operator",
-      "employer": "Employers Overload",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 46755.25,
-      "pay_max": 46755.25,
-      "pay_type": "annual",
-      "pay_display": "$46,755\u2013$46,755",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.633389,
-      "lng": -123.139563,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019378849?se=OlTnMpoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=0C5B282214B6890AF4B1DA494EF769A3FEA5E581",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "forklift",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
       "id": "live-csr-dispatch-prinsco-urce94e812e8",
       "title": "CSR/Dispatch",
       "employer": "Prinsco",
@@ -2844,8 +3092,8 @@
       "licenses_required": []
     },
     {
-      "id": "live-teller-branch-service-specialist-newberg-onpoint-credit-union-urce94e812e8",
-      "title": "Teller/Branch Service Specialist - Newberg",
+      "id": "live-instore-teller-branch-service-specialist-s-salem-onpoint-credit-union-urce94e812e8",
+      "title": "(INSTORE) Teller/ Branch Service Specialist - S Salem",
       "employer": "OnPoint Credit Union",
       "categories": [
         "retail"
@@ -2861,12 +3109,12 @@
       "pay_display": "$45,760\u2013$45,760",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Newberg",
-      "lat": 45.300118,
-      "lng": -122.973157,
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.946482,
+      "lng": -123.001894,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019555402?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
+      "apply_url": "https://www.adzuna.com/details/6021839682?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
       "source_query": "retail",
       "status": "open",
@@ -2875,7 +3123,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-care-coordinator-i-asm-research-an-accenture-federal-services-company-16be9e36a255",
+      "id": "live-care-coordinator-i-asm-research-an-accenture-federal-services-company-urce94e812e8",
       "title": "Care Coordinator I",
       "employer": "ASM Research, An Accenture Federal Services Company",
       "categories": [
@@ -2896,7 +3144,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019905103?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=BB9AB967F5105562DAF83369E8F416BE9E36A255",
+      "apply_url": "https://www.adzuna.com/details/6019905103?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -2931,6 +3179,37 @@
       "posted": "2026-12-17",
       "source": "adzuna",
       "source_query": "custodian",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-advanced-mechanical-assembler-chesapeake-va-serco-urce94e812e8",
+      "title": "Advanced Mechanical Assembler (Chesapeake, VA)",
+      "employer": "Serco",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 43582.18,
+      "pay_max": 43582.18,
+      "pay_type": "annual",
+      "pay_display": "$43,582\u2013$43,582",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021880906?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "forklift",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -2999,161 +3278,6 @@
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-d2ec71f9565c",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Woodburn",
-      "lat": 45.146589,
-      "lng": -122.856931,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020787200?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=975F5663C2E66C2260B806773665D2EC71F9565C",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-df095cd277f1",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.637292,
-      "lng": -123.116872,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020786745?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=194AF8D6FAA243C0B29F27FE5B8CDF095CD277F1",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-fa9644f39f4f",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Polk County, Monmouth",
-      "lat": 44.848452,
-      "lng": -123.233989,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020785775?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=9AC3344BCAE1B30AF5150D9D4F80FA9644F39F4F",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-b79ddae9371b",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.206592,
-      "lng": -123.216711,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020784656?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=7E5BC5948804148CBED7333C5616B79DDAE9371B",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-39b047c66f23",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020783255?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=D3C62B4FA86E1691CE1FCAFAD34839B047C66F23",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
       "id": "live-janitorial-cleaner-h-abm-urce94e812e8",
       "title": "Janitorial Cleaner (H)",
       "employer": "ABM",
@@ -3185,193 +3309,38 @@
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-d2ec71f9565c",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
+      "id": "live-inventory-specialist-walgreens-urce94e812e8",
+      "title": "Inventory Specialist",
+      "employer": "Walgreens",
       "categories": [
-        "retail"
+        "warehouse"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "retail"
+        "warehouse"
       ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
+      "pay_min": 41037.79,
+      "pay_max": 41037.79,
       "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Woodburn",
-      "lat": 45.146589,
-      "lng": -122.856931,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020787200?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=975F5663C2E66C2260B806773665D2EC71F9565C",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-df095cd277f1",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.637292,
-      "lng": -123.116872,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020786745?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=194AF8D6FAA243C0B29F27FE5B8CDF095CD277F1",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-fa9644f39f4f",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Polk County, Monmouth",
-      "lat": 44.848452,
-      "lng": -123.233989,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020785775?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=9AC3344BCAE1B30AF5150D9D4F80FA9644F39F4F",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-b79ddae9371b",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
+      "pay_display": "$41,038\u2013$41,038",
       "match_score": 65,
       "match_tier": "medium",
       "address": "US, Oregon, Yamhill County, Mcminnville",
       "lat": 45.206592,
       "lng": -123.216711,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020784656?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=7E5BC5948804148CBED7333C5616B79DDAE9371B",
+      "apply_url": "https://www.adzuna.com/details/6020832580?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
-      "source_query": "retail",
+      "source_query": "warehouse",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-delivery-driver-non-cdl-20-27-hr-coca-cola-39b047c66f23",
-      "title": "Coca-Cola - Delivery Driver (Non-CDL) $20-$27/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 41600.0,
-      "pay_max": 56160.0,
-      "pay_type": "annual",
-      "pay_display": "$41,600\u2013$56,160",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020783255?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=D3C62B4FA86E1691CE1FCAFAD34839B047C66F23",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-certified-nursing-assistant-cna-bridgeway-community-health-cd635d90137c",
-      "title": "Certified Nursing Assistant (CNA)",
-      "employer": "Bridgeway Community Health",
-      "categories": [
-        "general"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "general"
-      ],
-      "pay_min": 40791.62,
-      "pay_max": 40791.62,
-      "pay_type": "annual",
-      "pay_display": "$40,792\u2013$40,792",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Salem",
-      "lat": 44.947627,
-      "lng": -123.001188,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6018436065?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=BB285CF62CD24EC10EBF6DFCEE57CD635D90137C",
-      "posted": "2026-12-23",
-      "source": "adzuna",
-      "source_query": "custodian",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-retail-sales-part-time-lowe-s-8b70a090528b",
+      "id": "live-retail-sales-part-time-lowe-s-urce94e812e8",
       "title": "Retail Sales - Part Time",
       "employer": "Lowe's",
       "categories": [
@@ -3392,7 +3361,7 @@
       "lat": 45.01032,
       "lng": -123.01746,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020823973?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=D0575BBAE360573DE6662F0EADC18B70A090528B",
+      "apply_url": "https://www.adzuna.com/details/6020823973?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -3433,7 +3402,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-floral-clerk-kroger-family-of-companies-9f014282817a",
+      "id": "live-floral-clerk-kroger-family-of-companies-urce94e812e8",
       "title": "FLORAL/CLERK",
       "employer": "Kroger Family of Companies",
       "categories": [
@@ -3454,7 +3423,7 @@
       "lat": 44.637292,
       "lng": -123.116872,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020823764?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=DEEE4BDF3CA89E7CA92FD9D80B299F014282817A",
+      "apply_url": "https://www.adzuna.com/details/6020823764?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -3557,7 +3526,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-stocking-team-associate-walmart-dbf720f41efa",
+      "id": "live-stocking-team-associate-walmart-urce94e812e8",
       "title": "Stocking Team Associate",
       "employer": "Walmart",
       "categories": [
@@ -3578,7 +3547,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6019928047?se=OlTnMpoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=9C1BFE86C6621284AA518A7B0B06DBF720F41EFA",
+      "apply_url": "https://www.adzuna.com/details/6019928047?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "forklift",
@@ -3619,38 +3588,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-retail-sales-and-store-support-albertsons-urce94e812e8",
-      "title": "Retail Sales and Store Support",
-      "employer": "Albertsons",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 38197.95,
-      "pay_max": 38197.95,
-      "pay_type": "annual",
-      "pay_display": "$38,198\u2013$38,198",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.623769,
-      "lng": -123.071842,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019825594?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-janitorial-associate-walmart-5f8a8ba0beb2",
+      "id": "live-janitorial-associate-walmart-urce94e812e8",
       "title": "Janitorial Associate",
       "employer": "Walmart",
       "categories": [
@@ -3671,7 +3609,7 @@
       "lat": 44.94379,
       "lng": -123.02826,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6001269685?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=A3045480998300551B037DADB87F5F8A8BA0BEB2",
+      "apply_url": "https://www.adzuna.com/details/6001269685?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-12",
       "source": "adzuna",
       "source_query": "custodian",
@@ -3681,162 +3619,69 @@
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-warehouse-worker-general-laborer-18-26-hr-coca-cola-08a5d4eb0b66",
-      "title": "Coca-Cola Warehouse Worker - General Laborer $18-$26/hr",
-      "employer": "Coca Cola",
+      "id": "live-sales-associate-jewelry-consultant-kay-jewelers-salem-center-salem-or-kay-urce94e812e8",
+      "title": "Sales Associate / Jewelry Consultant - Kay Jewelers - Salem Center - Salem, OR",
+      "employer": "KAY",
       "categories": [
-        "warehouse"
+        "retail"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "warehouse"
+        "retail"
       ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
+      "pay_min": 38049.14,
+      "pay_max": 38049.14,
       "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
+      "pay_display": "$38,049\u2013$38,049",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.206592,
-      "lng": -123.216711,
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.946482,
+      "lng": -123.001894,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020788312?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=6FA7439332292898AA165CD2912208A5D4EB0B66",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021687930?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
-      "source_query": "warehouse",
+      "source_query": "retail",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-warehouse-worker-general-laborer-18-26-hr-coca-cola-13c6081f1710",
-      "title": "Coca-Cola Warehouse Worker - General Laborer $18-$26/hr",
-      "employer": "Coca Cola",
+      "id": "live-custodian-gervais-sd-1-urce94e812e8",
+      "title": "Custodian",
+      "employer": "Gervais Sd 1",
       "categories": [
-        "warehouse"
+        "general"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "warehouse"
+        "general"
       ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
+      "pay_min": 37752.0,
+      "pay_max": 49878.0,
       "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
+      "pay_display": "$37,752\u2013$49,878",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
+      "address": "US, Oregon, Marion County, Gervais",
+      "lat": 45.108175,
+      "lng": -122.897595,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020788268?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=3C538E66A47425EEE8FA0C706E6C13C6081F1710",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6012084024?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-20",
       "source": "adzuna",
-      "source_query": "warehouse",
+      "source_query": "custodian",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-warehouse-worker-general-laborer-18-26-hr-coca-cola-531dfc09a6e7",
-      "title": "Coca-Cola Warehouse Worker - General Laborer $18-$26/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.637292,
-      "lng": -123.116872,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020785446?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=C83BCA8523964088700286B2716C531DFC09A6E7",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-3f3e7e5b1930",
-      "title": "Amazon Prime Delivery Driver $18-$26/hr",
-      "employer": "Amazon",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020761984?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=D290E9B5F9BC2E33EC75059B6F793F3E7E5B1930",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-74851b65a6c5",
-      "title": "Amazon Prime Delivery Driver $18-$26/hr",
-      "employer": "Amazon",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.206592,
-      "lng": -123.216711,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020759599?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=7D8750CE93E59C2A33672E3A514A74851B65A6C5",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-28ae01836804",
+      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-urce94e812e8",
       "title": "Amazon Prime Delivery Driver $18-$26/hr",
       "employer": "Amazon",
       "categories": [
@@ -3857,8 +3702,8 @@
       "lat": 44.848452,
       "lng": -123.233989,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020758975?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=085B1FCAFB575671BFC70C7A673828AE01836804",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021846524?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
       "source_query": "warehouse",
       "status": "open",
@@ -3867,9 +3712,40 @@
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-warehouse-worker-general-laborer-18-26-hr-coca-cola-08a5d4eb0b66",
-      "title": "Coca-Cola Warehouse Worker - General Laborer $18-$26/hr",
-      "employer": "Coca Cola",
+      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-urce94e812e8",
+      "title": "Amazon Prime Delivery Driver $18-$26/hr",
+      "employer": "Amazon",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 37440.0,
+      "pay_max": 54080.0,
+      "pay_type": "annual",
+      "pay_display": "$37,440\u2013$54,080",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Woodburn",
+      "lat": 45.146589,
+      "lng": -122.856931,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021845518?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-urce94e812e8",
+      "title": "Amazon Prime Delivery Driver $18-$26/hr",
+      "employer": "Amazon",
       "categories": [
         "warehouse"
       ],
@@ -3888,50 +3764,19 @@
       "lat": 45.206592,
       "lng": -123.216711,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020788312?se=OlTnMpoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=6FA7439332292898AA165CD2912208A5D4EB0B66",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021845304?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
-      "source_query": "forklift",
+      "source_query": "warehouse",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-warehouse-worker-general-laborer-18-26-hr-coca-cola-13c6081f1710",
-      "title": "Coca-Cola Warehouse Worker - General Laborer $18-$26/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020788268?se=OlTnMpoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=3C538E66A47425EEE8FA0C706E6C13C6081F1710",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "forklift",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-warehouse-worker-general-laborer-18-26-hr-coca-cola-531dfc09a6e7",
-      "title": "Coca-Cola Warehouse Worker - General Laborer $18-$26/hr",
-      "employer": "Coca Cola",
+      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-urce94e812e8",
+      "title": "Amazon Prime Delivery Driver $18-$26/hr",
+      "employer": "Amazon",
       "categories": [
         "warehouse"
       ],
@@ -3950,203 +3795,48 @@
       "lat": 44.637292,
       "lng": -123.116872,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020785446?se=OlTnMpoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=C83BCA8523964088700286B2716C531DFC09A6E7",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021843380?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
-      "source_query": "forklift",
+      "source_query": "warehouse",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-3f3e7e5b1930",
+      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-urce94e812e8",
       "title": "Amazon Prime Delivery Driver $18-$26/hr",
       "employer": "Amazon",
       "categories": [
-        "driver"
+        "warehouse"
       ],
       "tags": [
         "live-feed",
         "adzuna",
-        "driver"
+        "warehouse"
       ],
       "pay_min": 37440.0,
       "pay_max": 54080.0,
       "pay_type": "annual",
       "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020761984?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=D290E9B5F9BC2E33EC75059B6F793F3E7E5B1930",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-74851b65a6c5",
-      "title": "Amazon Prime Delivery Driver $18-$26/hr",
-      "employer": "Amazon",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.206592,
-      "lng": -123.216711,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020759599?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=7D8750CE93E59C2A33672E3A514A74851B65A6C5",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-prime-delivery-driver-18-26-hr-amazon-28ae01836804",
-      "title": "Amazon Prime Delivery Driver $18-$26/hr",
-      "employer": "Amazon",
-      "categories": [
-        "driver"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "driver"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 54080.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$54,080",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Polk County, Monmouth",
-      "lat": 44.848452,
-      "lng": -123.233989,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020758975?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=085B1FCAFB575671BFC70C7A673828AE01836804",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "delivery driver",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-sales-merchandiser-18-24-hr-coca-cola-45efd22cef1f",
-      "title": "Coca-Cola Sales Merchandiser $18-$24/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 49920.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$49,920",
       "match_score": 65,
       "match_tier": "medium",
       "address": "US, Oregon, Marion County, Turner",
       "lat": 44.89876,
       "lng": -122.92704,
       "south_salem": true,
-      "apply_url": "https://www.adzuna.com/land/ad/6020787658?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=7FC1EA1794DEDDF88367C31E6D3345EFD22CEF1F",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021842547?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
-      "source_query": "retail",
+      "source_query": "warehouse",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
       "licenses_required": []
     },
     {
-      "id": "live-coca-cola-sales-merchandiser-18-24-hr-coca-cola-55a34637158d",
-      "title": "Coca-Cola Sales Merchandiser $18-$24/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 49920.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$49,920",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.206592,
-      "lng": -123.216711,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020787374?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=E0204A4A3F8A04DBA588E76A2D2A55A34637158D",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-coca-cola-sales-merchandiser-18-24-hr-coca-cola-51201c9eb854",
-      "title": "Coca-Cola Sales Merchandiser $18-$24/hr",
-      "employer": "Coca Cola",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 37440.0,
-      "pay_max": 49920.0,
-      "pay_type": "annual",
-      "pay_display": "$37,440\u2013$49,920",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.637292,
-      "lng": -123.116872,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020784863?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=5515B4C19D7942C1DEC638CC3F6C51201C9EB854",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "retail",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-store-manager-silverton-or-store-18394-dollar-general-91227bf7ea74",
+      "id": "live-store-manager-silverton-or-store-18394-dollar-general-urce94e812e8",
       "title": "STORE MANAGER - SILVERTON, OR STORE 18394",
       "employer": "Dollar General",
       "categories": [
@@ -4167,7 +3857,7 @@
       "lat": 45.000496,
       "lng": -122.770379,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020812310?se=uLxyNJoA8hGIIfOwjlDbWg&utm_medium=api&utm_source=94e812e8&v=33DF5D13CBD5459B30927F6C8E7891227BF7EA74",
+      "apply_url": "https://www.adzuna.com/details/6020812310?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "retail",
@@ -4208,7 +3898,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-logistics-coordinator-aerotek-c3ac13125e17",
+      "id": "live-logistics-coordinator-aerotek-urce94e812e8",
       "title": "Logistics Coordinator",
       "employer": "Aerotek",
       "categories": [
@@ -4229,7 +3919,7 @@
       "lat": 44.637292,
       "lng": -123.116872,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020804320?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=62029251BCDEFCFA9C03F4E4DB36C3AC13125E17",
+      "apply_url": "https://www.adzuna.com/details/6020804320?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-25",
       "source": "adzuna",
       "source_query": "warehouse",
@@ -4239,7 +3929,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-maintenance-o-n-position-walmart-8e65bde6e5b9",
+      "id": "live-maintenance-o-n-position-walmart-urce94e812e8",
       "title": "Maintenance O/N Position",
       "employer": "Walmart",
       "categories": [
@@ -4260,7 +3950,7 @@
       "lat": 44.637292,
       "lng": -123.116872,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6008352874?se=5v8BNJoA8hG5zIpX91Ivxw&utm_medium=api&utm_source=94e812e8&v=9FCBF19F10CC705AE3436A8E5D9C8E65BDE6E5B9",
+      "apply_url": "https://www.adzuna.com/details/6008352874?utm_medium=api&utm_source=94e812e8",
       "posted": "2026-12-17",
       "source": "adzuna",
       "source_query": "custodian",
@@ -4301,37 +3991,6 @@
       "licenses_required": []
     },
     {
-      "id": "live-forklift-operator-swing-ufp-industries-urce94e812e8",
-      "title": "Forklift Operator - SWING",
-      "employer": "UFP Industries",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 36584.97,
-      "pay_max": 36584.97,
-      "pay_type": "annual",
-      "pay_display": "$36,585\u2013$36,585",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Woodburn",
-      "lat": 45.143731,
-      "lng": -122.855373,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/5999572828?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-11",
-      "source": "adzuna",
-      "source_query": "forklift",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
       "id": "live-warehouse-worker-veterinary-service-urce94e812e8",
       "title": "Warehouse Worker",
       "employer": "Veterinary Service",
@@ -4357,37 +4016,6 @@
       "posted": "2026-12-24",
       "source": "adzuna",
       "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-store-manager-silverton-or-store-18394-dollar-general-urce94e812e8",
-      "title": "Store Manager - Silverton, Or Store 18394",
-      "employer": "Dollar General",
-      "categories": [
-        "retail"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "retail"
-      ],
-      "pay_min": 36328.32,
-      "pay_max": 36328.32,
-      "pay_type": "annual",
-      "pay_display": "$36,328\u2013$36,328",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Silverton",
-      "lat": 45.005121,
-      "lng": -122.783146,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/details/6019587863?utm_medium=api&utm_source=94e812e8",
-      "posted": "2026-12-24",
-      "source": "adzuna",
-      "source_query": "retail",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
@@ -4425,100 +4053,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-295be88282eb",
-      "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
-      "employer": "Amazon",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 35360.0,
-      "pay_max": 47840.0,
-      "pay_type": "annual",
-      "pay_display": "$35,360\u2013$47,840",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Woodburn",
-      "lat": 45.146589,
-      "lng": -122.856931,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764727?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=829FC4F9CB2B3D881796FEB7D3AD295BE88282EB",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-fa15d3d52065",
-      "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
-      "employer": "Amazon",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 35360.0,
-      "pay_max": 47840.0,
-      "pay_type": "annual",
-      "pay_display": "$35,360\u2013$47,840",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.637292,
-      "lng": -123.116872,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764597?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=7C3E2B06238FAA803E02356C1AC2FA15D3D52065",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-f2499c9f3ee6",
-      "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
-      "employer": "Amazon",
-      "categories": [
-        "warehouse"
-      ],
-      "tags": [
-        "live-feed",
-        "adzuna",
-        "warehouse"
-      ],
-      "pay_min": 35360.0,
-      "pay_max": 47840.0,
-      "pay_type": "annual",
-      "pay_display": "$35,360\u2013$47,840",
-      "match_score": 65,
-      "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Keizer",
-      "lat": 45.01032,
-      "lng": -123.01746,
-      "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764275?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=2C044BE259EC1C5ED6AC756B6AEBF2499C9F3EE6",
-      "posted": "2026-12-25",
-      "source": "adzuna",
-      "source_query": "warehouse",
-      "status": "open",
-      "priority_call": false,
-      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
-      "licenses_required": []
-    },
-    {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-79f9633542d7",
+      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-urce94e812e8",
       "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
       "employer": "Amazon",
       "categories": [
@@ -4539,8 +4074,8 @@
       "lat": 44.89876,
       "lng": -122.92704,
       "south_salem": true,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764244?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=A75DE328568687E8BF7845F1297179F9633542D7",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021845682?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
       "source_query": "warehouse",
       "status": "open",
@@ -4549,7 +4084,7 @@
       "licenses_required": []
     },
     {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-7d2a63478751",
+      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-urce94e812e8",
       "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
       "employer": "Amazon",
       "categories": [
@@ -4566,12 +4101,12 @@
       "pay_display": "$35,360\u2013$47,840",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Yamhill County, Mcminnville",
-      "lat": 45.206592,
-      "lng": -123.216711,
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764189?se=DLFPMpoA8hG9T98GgRMdPQ&utm_medium=api&utm_source=94e812e8&v=AE194812173C7F7638405DF36C987D2A63478751",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6021844709?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
       "source": "adzuna",
       "source_query": "warehouse",
       "status": "open",
@@ -4611,9 +4146,319 @@
       "licenses_required": []
     },
     {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-295be88282eb",
-      "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
+      "id": "live-cleaner-7am-3-30pm-m-f-salem-or-marsden-services-urce94e812e8",
+      "title": "Cleaner 7am-3:30pm M-F (Salem, OR)",
+      "employer": "Marsden Services",
+      "categories": [
+        "general"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "general"
+      ],
+      "pay_min": 35360.0,
+      "pay_max": 36400.0,
+      "pay_type": "annual",
+      "pay_display": "$35,360\u2013$36,400",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.946482,
+      "lng": -123.001894,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6000932235?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-12",
+      "source": "adzuna",
+      "source_query": "custodian",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-bottledrop-material-handler-south-salem-oregon-beverage-recycling-cooperative-urce94e812e8",
+      "title": "BottleDrop Material Handler - South Salem",
+      "employer": "Oregon Beverage Recycling Cooperative",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 35131.0,
+      "pay_max": 35131.0,
+      "pay_type": "annual",
+      "pay_display": "$35,131\u2013$35,131",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.902118,
+      "lng": -123.04808,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021510628?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-warehouse-operator-allied-seed-albany-or-growmark-inc-urce94e812e8",
+      "title": "Warehouse Operator - Allied Seed - Albany, OR",
+      "employer": "GROWMARK, Inc.",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 34606.95,
+      "pay_max": 34606.95,
+      "pay_type": "annual",
+      "pay_display": "$34,607\u2013$34,607",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Linn County, Albany",
+      "lat": 44.633389,
+      "lng": -123.139563,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6019549453?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-24",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-warehouse-part-time-overnight-lowe-s-home-centers-urce94e812e8",
+      "title": "Warehouse Part Time Overnight",
+      "employer": "Lowe's Home Centers",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 34465.19,
+      "pay_max": 34465.19,
+      "pay_type": "annual",
+      "pay_display": "$34,465\u2013$34,465",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Keizer",
+      "lat": 45.002807,
+      "lng": -123.020964,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6008387036?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-17",
+      "source": "adzuna",
+      "source_query": "forklift",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-custodian-full-time-regular-woodburn-high-school-woodburn-sd-103-urce94e812e8",
+      "title": "Custodian (Full-Time/Regular) - Woodburn High School",
+      "employer": "Woodburn SD 103",
+      "categories": [
+        "general"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "general"
+      ],
+      "pay_min": 33647.46,
+      "pay_max": 33647.46,
+      "pay_type": "annual",
+      "pay_display": "$33,647\u2013$33,647",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Woodburn",
+      "lat": 45.143731,
+      "lng": -122.855373,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6006185384?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-16",
+      "source": "adzuna",
+      "source_query": "custodian",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-amazon-customer-service-work-from-home-16-24-hr-amazon-urce94e812e8",
+      "title": "Amazon Customer Service - Work From Home $16-$24/hr",
       "employer": "Amazon",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 33280.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$33,280\u2013$49,920",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Polk County, Monmouth",
+      "lat": 44.848452,
+      "lng": -123.233989,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021849067?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-amazon-customer-service-work-from-home-16-24-hr-amazon-urce94e812e8",
+      "title": "Amazon Customer Service - Work From Home $16-$24/hr",
+      "employer": "Amazon",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 33280.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$33,280\u2013$49,920",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Woodburn",
+      "lat": 45.146589,
+      "lng": -122.856931,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021848731?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-amazon-customer-service-work-from-home-16-24-hr-amazon-urce94e812e8",
+      "title": "Amazon Customer Service - Work From Home $16-$24/hr",
+      "employer": "Amazon",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 33280.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$33,280\u2013$49,920",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Turner",
+      "lat": 44.89876,
+      "lng": -122.92704,
+      "south_salem": true,
+      "apply_url": "https://www.adzuna.com/details/6021847802?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-amazon-customer-service-work-from-home-16-24-hr-amazon-urce94e812e8",
+      "title": "Amazon Customer Service - Work From Home $16-$24/hr",
+      "employer": "Amazon",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 33280.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$33,280\u2013$49,920",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Keizer",
+      "lat": 45.01032,
+      "lng": -123.01746,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021844747?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-amazon-customer-service-work-from-home-16-24-hr-amazon-urce94e812e8",
+      "title": "Amazon Customer Service - Work From Home $16-$24/hr",
+      "employer": "Amazon",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 33280.0,
+      "pay_max": 49920.0,
+      "pay_type": "annual",
+      "pay_display": "$33,280\u2013$49,920",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Yamhill County, Mcminnville",
+      "lat": 45.206592,
+      "lng": -123.216711,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021843107?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-26",
+      "source": "adzuna",
+      "source_query": "warehouse",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-delivery-driver-automotive-parts-retailer-wilson-s-napa-auto-parts-urce94e812e8",
+      "title": "Delivery Driver - Automotive Parts Retailer",
+      "employer": "Wilson's NAPA Auto Parts",
       "categories": [
         "driver"
       ],
@@ -4622,18 +4467,18 @@
         "adzuna",
         "driver"
       ],
-      "pay_min": 35360.0,
-      "pay_max": 47840.0,
+      "pay_min": 33280.0,
+      "pay_max": 33280.0,
       "pay_type": "annual",
-      "pay_display": "$35,360\u2013$47,840",
+      "pay_display": "$33,280\u2013$33,280",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Marion County, Woodburn",
-      "lat": 45.146589,
-      "lng": -122.856931,
+      "address": "US, Oregon, Linn County, Albany",
+      "lat": 44.637292,
+      "lng": -123.116872,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764727?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=829FC4F9CB2B3D881796FEB7D3AD295BE88282EB",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6018077191?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-23",
       "source": "adzuna",
       "source_query": "delivery driver",
       "status": "open",
@@ -4642,9 +4487,40 @@
       "licenses_required": []
     },
     {
-      "id": "live-amazon-warehouse-shopper-order-fulfillment-associate-17-23-hr-amazon-fa15d3d52065",
-      "title": "Amazon Warehouse - Shopper / Order Fulfillment Associate $17-$23/hr",
-      "employer": "Amazon",
+      "id": "live-warehouse-part-time-overnight-lowe-s-home-centers-urce94e812e8",
+      "title": "Warehouse Part Time Overnight",
+      "employer": "Lowe's Home Centers",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 33188.79,
+      "pay_max": 33188.79,
+      "pay_type": "annual",
+      "pay_display": "$33,189\u2013$33,189",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Linn County, Albany",
+      "lat": 44.633389,
+      "lng": -123.139563,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6008199829?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-17",
+      "source": "adzuna",
+      "source_query": "forklift",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-delivery-expert-07208-3402-commercial-st-se-domino-s-franchise-urce94e812e8",
+      "title": "Delivery Expert(07208) - 3402 Commercial St SE",
+      "employer": "Domino's Franchise",
       "categories": [
         "driver"
       ],
@@ -4653,20 +4529,144 @@
         "adzuna",
         "driver"
       ],
-      "pay_min": 35360.0,
-      "pay_max": 47840.0,
+      "pay_min": 32871.84,
+      "pay_max": 32871.84,
       "pay_type": "annual",
-      "pay_display": "$35,360\u2013$47,840",
+      "pay_display": "$32,872\u2013$32,872",
       "match_score": 65,
       "match_tier": "medium",
-      "address": "US, Oregon, Linn County, Albany",
-      "lat": 44.637292,
-      "lng": -123.116872,
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.946482,
+      "lng": -123.001894,
       "south_salem": false,
-      "apply_url": "https://www.adzuna.com/land/ad/6020764597?se=-FZnM5oA8hGZYdK6z4Ms1g&utm_medium=api&utm_source=94e812e8&v=7C3E2B06238FAA803E02356C1AC2FA15D3D52065",
-      "posted": "2026-12-25",
+      "apply_url": "https://www.adzuna.com/details/6017093666?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-22",
       "source": "adzuna",
       "source_query": "delivery driver",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-general-production-worker-aerotek-urce94e812e8",
+      "title": "General Production Worker",
+      "employer": "Aerotek",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 32763.8,
+      "pay_max": 32763.8,
+      "pay_type": "annual",
+      "pay_display": "$32,764\u2013$32,764",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Salem",
+      "lat": 44.94379,
+      "lng": -123.02826,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6011209898?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-19",
+      "source": "adzuna",
+      "source_query": "forklift",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-facilities-maintenance-garland-nursery-3eb9eec19614",
+      "title": "Facilities Maintenance",
+      "employer": "Garland Nursery",
+      "categories": [
+        "warehouse"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "warehouse"
+      ],
+      "pay_min": 32514.97,
+      "pay_max": 32514.97,
+      "pay_type": "annual",
+      "pay_display": "$32,515\u2013$32,515",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Benton County, Corvallis",
+      "lat": 44.642031,
+      "lng": -123.275878,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/land/ad/6020415290?se=JrmmjVsB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=94e812e8&v=DAF392F20ADB8BF026D0DC66353D3EB9EEC19614",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "forklift",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-retail-sales-associate-part-time-autozone-urce94e812e8",
+      "title": "Retail Sales Associate - Part Time",
+      "employer": "AutoZone",
+      "categories": [
+        "retail"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "retail"
+      ],
+      "pay_min": 32488.28,
+      "pay_max": 32488.28,
+      "pay_type": "annual",
+      "pay_display": "$32,488\u2013$32,488",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Marion County, Silverton",
+      "lat": 45.000496,
+      "lng": -122.770379,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6021351063?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-25",
+      "source": "adzuna",
+      "source_query": "retail",
+      "status": "open",
+      "priority_call": false,
+      "experience_pitch": "Live listing \u2014 confirm still open before applying.",
+      "licenses_required": []
+    },
+    {
+      "id": "live-customer-service-associate-pt-pump-attendant-site-523-american-retail-services-urce94e812e8",
+      "title": "Customer Service Associate PT/Pump Attendant - Site 523",
+      "employer": "American Retail Services",
+      "categories": [
+        "general"
+      ],
+      "tags": [
+        "live-feed",
+        "adzuna",
+        "general"
+      ],
+      "pay_min": 32344.0,
+      "pay_max": 34424.0,
+      "pay_type": "annual",
+      "pay_display": "$32,344\u2013$34,424",
+      "match_score": 65,
+      "match_tier": "medium",
+      "address": "US, Oregon, Yamhill County, Mcminnville",
+      "lat": 45.206592,
+      "lng": -123.216711,
+      "south_salem": false,
+      "apply_url": "https://www.adzuna.com/details/6001208719?utm_medium=api&utm_source=94e812e8",
+      "posted": "2026-12-12",
+      "source": "adzuna",
+      "source_query": "custodian",
       "status": "open",
       "priority_call": false,
       "experience_pitch": "Live listing \u2014 confirm still open before applying.",
